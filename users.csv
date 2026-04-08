@@ -1,0 +1,5 @@
+Name,Email,Sam,OU
+鈴木二郎,suzuki.jirou@hirotanoblog.local,suzukin,"OU=営業部,DC=test-domain,DC=local"
+高橋三郎,takahashi.saburou@hirotanoblog.local,takahashis,"OU=営業部,DC=test-domain,DC=local"
+田中四郎,tanaka.shirou@hirotanoblog.local,tanakas,"OU=営業部,DC=test-domain,DC=local"
+山田五郎,yamada.gorou@hirotanoblog.local,yamadag,"OU=営業部,DC=test-domain,DC=local"

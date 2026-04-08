@@ -1,0 +1,2 @@
+# 「Users.csv」という名前のCSVファイルから複数のユーザーを作成するコマンド
+Import-Csv -Path "C:\work\users.csv" | ForEach-Object {New-ADUser -Name $_.name -DisplayName $_.name -SamAccountName $_.sam -UserPrincipalName $_.email -Path $_.ou -AccountPassword (ConvertTo-SecureString -AsPlainText 'P@ssw0rd' -Force) -Enabled $true -ChangePasswordAtLogon $true}
